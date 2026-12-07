@@ -94,7 +94,7 @@ To retrain the model, run the notebook in `plant-disease-model/` on Kaggle or Go
 
 ## Limitations
 
-- This is a static website: the fertilizer and scheme information is written into the pages and was collected in 2024, so it may be out of date. Official sources should always be checked.
+- This is a static website: the fertilizer and scheme information is written into the pages, so it may be out of date. Official sources should always be checked.
 - Crop and land listings are stored only in the visitor's own browser; there is no shared database or backend.
 - The disease detector only knows the 38 PlantVillage classes. A leaf from another crop or with another disease will still be matched to one of these classes, so a low confidence score should be treated as "unknown".
 - The detector was trained on photos of single leaves on plain backgrounds and is less reliable on field photos. Its result is an estimate and does not replace advice from an agricultural expert.
